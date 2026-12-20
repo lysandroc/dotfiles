@@ -1,5 +1,5 @@
 {
-  "Working Directory" : "\/Users\/lysandroc",
+  "Working Directory" : "\/Users\/lysandroc\/projects",
   "Prompt Before Closing 2" : false,
   "Selected Text Color" : {
     "Red Component" : 0.76881951093673706,
@@ -336,7 +336,7 @@
   ],
   "Unicode Normalization" : 0,
   "Visual Bell" : true,
-  "Custom Directory" : "No",
+  "Custom Directory" : "Yes",
   "Ansi 5 Color" : {
     "Red Component" : 0.90026551485061646,
     "Color Space" : "sRGB",
