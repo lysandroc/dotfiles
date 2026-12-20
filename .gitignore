@@ -1,1 +1,3 @@
 /scripts/Brewfile.lock.json
+.DS_Store
+*.swp
