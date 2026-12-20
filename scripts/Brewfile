@@ -1,31 +1,23 @@
-tap "homebrew/cask-fonts"
-tap "homebrew/bundle"
-tap "homebrew/cask"
-tap "homebrew/core"
-tap "homebrew/services"
-tap "homebrew/cask-fonts"
-brew "starship"
-brew "zsh"
-brew "zsh-completions"
-brew "neovim", args: ["HEAD"]
-brew "asdf"
-brew "gnupg"
+# Lightweight Brewfile: only what these dotfiles themselves use.
+# Need something else? `brew install <name>` and add it here if you want it on the next Mac.
+#   brew bundle --file=~/dotfiles/scripts/Brewfile
+
+# Shell & terminal tools (aliases, .zshrc, tmux, nvim, .gitconfig)
+brew "starship"     # prompt; .zshrc runs it unconditionally
 brew "tmux"
-brew "rabbitmq"
-brew "mackup"
-brew "openvpn", restart_service: true
+brew "neovim"       # a fresh install is 0.13; the old machine ran 0.9.5 (re-check plugins)
 brew "fzf"
-brew "eza"
-brew "ripgrep"
+brew "ripgrep"      # telescope live_grep, FZF_DEFAULT_COMMAND
+brew "fd"           # telescope, cd_with_fzf
+brew "bat"          # `cat` alias, fzf preview
+brew "eza"          # ls / ll / tree aliases
+brew "git-delta"    # git pager (.gitconfig)
+brew "gh"           # ghpr / ghvw aliases
 brew "autojump"
-brew "fd"
-brew "git-delta"
-brew "bat"
-brew "bat-extras"
-brew "font-plemol-jp"
-brew "font-plemol-jp-nf"
-brew "font-plemol-jp-hs"
-cask "font-fira-code"
-cask "homebrew/cask-versions/adoptopenjdk8"
-cask "telegram"
-cask "visual-studio-code-insiders"
+brew "asdf"         # node for nvim LSPs; setup.sh adds the nodejs plugin
+
+# Terminal + fonts (the iTerm profile in this repo uses PlemolJP)
+cask "iterm2"
+cask "font-plemol-jp"
+cask "font-plemol-jp-nf"
+cask "font-plemol-jp-hs"
