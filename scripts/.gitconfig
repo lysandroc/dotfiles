@@ -1,6 +1,6 @@
 [user]
 	email = lysandroc@gmail.com
-	name = Lysandro Carioca
+	name = lysandroc
   signingkey = ~/.ssh/github.pub
 [core]
 	pager = delta
