@@ -1,0 +1,279 @@
+{
+  "ASCII Anti Aliased" : true,
+  "ASCII Ligatures" : true,
+  "Allow Title Reporting" : true,
+  "Ambiguous Double Width" : false,
+  "Ansi 0 Color" : {
+    "Blue Component" : 0.1937013864517212,
+    "Green Component" : 0.15575926005840302,
+    "Red Component" : 0.0
+  },
+  "Ansi 1 Color" : {
+    "Blue Component" : 0.14145714044570923,
+    "Green Component" : 0.10840655118227005,
+    "Red Component" : 0.8192697763442993
+  },
+  "Ansi 10 Color" : {
+    "Blue Component" : 0.5193102955818176,
+    "Green Component" : 0.9369955062866211,
+    "Red Component" : 0.3174487054347992
+  },
+  "Ansi 11 Color" : {
+    "Blue Component" : 0.1584954559803009,
+    "Green Component" : 0.4943007528781891,
+    "Red Component" : 0.6971083879470825
+  },
+  "Ansi 12 Color" : {
+    "Blue Component" : 0.7839322686195374,
+    "Green Component" : 0.5555351972579956,
+    "Red Component" : 0.09199663996696472
+  },
+  "Ansi 13 Color" : {
+    "Blue Component" : 0.5583886504173279,
+    "Green Component" : 0.3028915822505951,
+    "Red Component" : 0.886243999004364
+  },
+  "Ansi 14 Color" : {
+    "Blue Component" : 0.6201876997947693,
+    "Green Component" : 0.7016708850860596,
+    "Red Component" : 0.0
+  },
+  "Ansi 15 Color" : {
+    "Blue Component" : 0.8640598058700562,
+    "Green Component" : 0.9579439163208008,
+    "Red Component" : 0.9894341826438904
+  },
+  "Ansi 2 Color" : {
+    "Blue Component" : 0.42409399151802063,
+    "Green Component" : 0.7455558180809021,
+    "Red Component" : 0.42339208722114563
+  },
+  "Ansi 3 Color" : {
+    "Blue Component" : 0.023484811186790466,
+    "Green Component" : 0.4675142467021942,
+    "Red Component" : 0.6474647521972656
+  },
+  "Ansi 4 Color" : {
+    "Blue Component" : 0.7823141813278198,
+    "Green Component" : 0.46265947818756104,
+    "Red Component" : 0.12754884362220764
+  },
+  "Ansi 5 Color" : {
+    "Blue Component" : 0.4351663589477539,
+    "Green Component" : 0.10802463442087173,
+    "Red Component" : 0.777389407157898
+  },
+  "Ansi 6 Color" : {
+    "Blue Component" : 0.5250227451324463,
+    "Green Component" : 0.570823609828949,
+    "Red Component" : 0.1467953473329544
+  },
+  "Ansi 7 Color" : {
+    "Blue Component" : 0.7978110313415527,
+    "Green Component" : 0.8900123834609985,
+    "Red Component" : 0.916110634803772
+  },
+  "Ansi 8 Color" : {
+    "Blue Component" : 0.5350551605224609,
+    "Green Component" : 0.39142724871635437,
+    "Red Component" : 0.0
+  },
+  "Ansi 9 Color" : {
+    "Blue Component" : 0.23225757479667664,
+    "Green Component" : 0.08450446277856827,
+    "Red Component" : 0.9594110250473022
+  },
+  "Application Keypad Allowed" : false,
+  "BM Growl" : true,
+  "Background Color" : {
+    "Blue Component" : 0.15170273184776306,
+    "Green Component" : 0.1178361028432846,
+    "Red Component" : 0.0
+  },
+  "Background Image Location" : "",
+  "Badge Color" : {
+    "Alpha Component" : 0.5,
+    "Blue Component" : 0.0,
+    "Color Space" : "sRGB",
+    "Green Component" : 0.14910030364990234,
+    "Red Component" : 1.0
+  },
+  "Blinking Cursor" : true,
+  "Blur" : true,
+  "Blur Radius" : 10.299830190557834,
+  "Bold Color" : {
+    "Blue Component" : 0.8268711566925049,
+    "Green Component" : 0.8345006704330444,
+    "Red Component" : 0.7091325521469116
+  },
+  "Character Encoding" : 4,
+  "Close Sessions On End" : 1,
+  "Columns" : 90,
+  "Command" : "/usr/local/bin/tmux -CC new -A s main",
+  "Cursor Color" : {
+    "Blue Component" : 0.0,
+    "Green Component" : 0.29334646463394165,
+    "Red Component" : 0.9547511339187622
+  },
+  "Cursor Guide Color" : {
+    "Alpha Component" : 0.25,
+    "Blue Component" : 1.0,
+    "Color Space" : "sRGB",
+    "Green Component" : 0.9268137812614441,
+    "Red Component" : 0.7021402716636658
+  },
+  "Cursor Text Color" : {
+    "Blue Component" : 0.1937013864517212,
+    "Green Component" : 0.15575926005840302,
+    "Red Component" : 0.0
+  },
+  "Cursor Type" : 0,
+  "Custom Command" : "No",
+  "Custom Directory" : "No",
+  "Default Bookmark" : "No",
+  "Description" : "Default",
+  "Disable Window Resizing" : true,
+  "Draw Powerline Glyphs" : true,
+  "Flashing Bell" : false,
+  "Foreground Color" : {
+    "Blue Component" : 0.7630731463432312,
+    "Green Component" : 0.7592126131057739,
+    "Red Component" : 0.6100099086761475
+  },
+  "Guid" : "401D0029-2756-4F2A-9925-7F74CD0CF519",
+  "Has Hotkey" : false,
+  "Horizontal Spacing" : 1.0,
+  "HotKey Activated By Modifier" : false,
+  "HotKey Alternate Shortcuts" : [],
+  "HotKey Characters" : "",
+  "HotKey Characters Ignoring Modifiers" : "",
+  "HotKey Key Code" : 0,
+  "HotKey Modifier Activation" : 2,
+  "HotKey Modifier Flags" : 0,
+  "HotKey Window Animates" : true,
+  "HotKey Window AutoHides" : true,
+  "HotKey Window Dock Click Action" : 0,
+  "HotKey Window Floats" : true,
+  "HotKey Window Reopens On Activation" : false,
+  "Idle Code" : 0,
+  "Initial Text" : "/opt/homebrew/bin/tmux -CC new -A s main",
+  "Jobs to Ignore" : [
+    "rlogin",
+    "ssh",
+    "slogin",
+    "telnet"
+  ],
+  "Keyboard Map" : {
+    "0x7f-0x80000" : {
+      "Action" : 11,
+      "Text" : "0x1b 0x7f"
+    },
+    "0xf702-0x280000" : {
+      "Action" : 10,
+      "Text" : "b"
+    },
+    "0xf702-0x300000" : {
+      "Action" : 10,
+      "Text" : "[H"
+    },
+    "0xf703-0x280000" : {
+      "Action" : 10,
+      "Text" : "f"
+    },
+    "0xf703-0x300000" : {
+      "Action" : 10,
+      "Text" : "[F"
+    }
+  },
+  "Link Color" : {
+    "Alpha Component" : 1.0,
+    "Blue Component" : 0.7342270612716675,
+    "Color Space" : "sRGB",
+    "Green Component" : 0.3591529428958893,
+    "Red Component" : 0.0
+  },
+  "Minimum Contrast" : 0,
+  "Mouse Reporting" : true,
+  "Mouse Reporting allow clicks and drags" : true,
+  "Mouse Reporting allow mouse wheel" : true,
+  "Name" : "tmux",
+  "Non Ascii Font" : "HackNFM-Italic 18",
+  "Non-ASCII Anti Aliased" : true,
+  "Non-ASCII Ligatures" : true,
+  "Normal Font" : "PlemolJP-TextItalic 18",
+  "Only The Default BG Color Uses Transparency" : false,
+  "Open Toolbelt" : false,
+  "Option Key Sends" : 2,
+  "Prompt Before Closing 2" : false,
+  "Right Option Key Sends" : 0,
+  "Rows" : 35,
+  "Screen" : 0,
+  "Scrollback Lines" : 1000,
+  "Selected Text Color" : {
+    "Blue Component" : 0.5573205351829529,
+    "Green Component" : 0.5624475479125977,
+    "Red Component" : 0.477973610162735
+  },
+  "Selection Color" : {
+    "Blue Component" : 0.2816705107688904,
+    "Green Component" : 0.21576285362243652,
+    "Red Component" : 0.0
+  },
+  "Send Code When Idle" : false,
+  "Session Close Undo Timeout" : 10,
+  "Shortcut" : "",
+  "Show Status Bar" : false,
+  "Silence Bell" : false,
+  "Space" : 0,
+  "Status Bar Layout" : {
+    "advanced configuration" : {
+      "algorithm" : 0,
+      "auto-rainbow style" : 1,
+      "font" : ".AppleSystemUIFont 12"
+    },
+    "components" : []
+  },
+  "Sync Title" : false,
+  "Tags" : [],
+  "Terminal Type" : "xterm-256color",
+  "Transparency" : 0.1559761550706938,
+  "Triggers" : [
+    {
+      "action" : "iTermEnterWorkgroupTrigger",
+      "contentregex" : "",
+      "disabled" : false,
+      "eventParams" : {
+        "jobName" : "claude"
+      },
+      "matchType" : 113,
+      "parameter" : "builtin.claudeCode",
+      "partial" : false,
+      "regex" : ""
+    },
+    {
+      "action" : "iTermExitWorkgroupTrigger",
+      "contentregex" : "",
+      "disabled" : false,
+      "eventParams" : {
+        "jobName" : "claude",
+        "leaderOnly" : true
+      },
+      "matchType" : 114,
+      "parameter" : "",
+      "partial" : false,
+      "regex" : ""
+    }
+  ],
+  "Unicode Normalization" : 0,
+  "Unicode Version" : 9,
+  "Unlimited Scrollback" : false,
+  "Use Bold Font" : true,
+  "Use Bright Bold" : true,
+  "Use Custom Window Title" : false,
+  "Use Italic Font" : true,
+  "Use Non-ASCII Font" : true,
+  "Vertical Spacing" : 1.0,
+  "Visual Bell" : true,
+  "Window Type" : 12,
+  "Working Directory" : "/Users/lysandroc"
+}
