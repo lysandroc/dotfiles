@@ -16,8 +16,7 @@ brew "gh"           # ghpr / ghvw aliases
 brew "autojump"
 brew "asdf"         # node for nvim LSPs; setup.sh adds the nodejs plugin
 
-# Terminal + fonts (the iTerm profile in this repo uses PlemolJP)
+# Terminal + fonts (iTerm profile "dev_profile" uses Hack Nerd Font, "tmux" uses PlemolJP + Hack)
 cask "iterm2"
+cask "font-hack-nerd-font"
 cask "font-plemol-jp"
-cask "font-plemol-jp-nf"
-cask "font-plemol-jp-hs"
